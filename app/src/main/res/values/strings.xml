@@ -1,3 +1,30 @@
 <resources>
-    <string name="app_name">lab</string>
+    <string name="app_name">Adventure Tracker</string>
+
+    <string name="adventures_title">Мої пригоди</string>
+    <string name="add_adventure_title">Додати пригоду</string>
+
+    <string name="adventure_title">Назва пригоди</string>
+    <string name="adventure_location">Місце подорожі</string>
+    <string name="adventure_description">Опис пригоди</string>
+
+    <string name="adventure_visited">Відвідано</string>
+    <string name="status_visited">Відвідано</string>
+    <string name="status_not_visited">Не відвідано</string>
+
+    <string name="save">Зберегти</string>
+    <string name="cancel">Скасувати</string>
+
+    <string name="empty_adventures">Пригод поки немає</string>
+
+    <string name="section_general">Основна інформація</string>
+    <string name="section_statistics">Статистика подорожі</string>
+    <string name="section_photo">Фотографія</string>
+
+    <string name="adventure_date">Дата</string>
+    <string name="adventure_distance">Відстань (км)</string>
+    <string name="adventure_steps">Кількість кроків</string>
+    <string name="adventure_duration">Тривалість (хв)</string>
+    <string name="adventure_elevation">Набір висоти (м)</string>
+    <string name="adventure_photo">URI фотографії (необов\'язково)</string>
 </resources>
