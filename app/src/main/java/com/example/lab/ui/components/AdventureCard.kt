@@ -16,9 +16,13 @@ import com.example.lab.model.Adventure
 @Composable
 fun AdventureCard(
     adventure: Adventure,
+    onclick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Card(modifier = modifier.fillMaxWidth()) {
+    Card(
+        onclick,
+        modifier = modifier.fillMaxWidth()
+    ) {
         Column(
             modifier = Modifier.padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(6.dp)

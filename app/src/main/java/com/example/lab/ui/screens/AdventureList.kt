@@ -23,6 +23,7 @@ import com.example.lab.ui.theme.LabTheme
 @Composable
 fun AdventureList(
     adventures: List<Adventure>,
+    onAdventureClick: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
     if (adventures.isEmpty()) {
@@ -44,19 +45,13 @@ fun AdventureList(
                 items = adventures,
                 key = { adventure -> adventure.id }
             ) { adventure ->
-                AdventureCard(adventure)
+                AdventureCard(
+                    adventure = adventure,
+                    onclick = {
+                        onAdventureClick(adventure.id)
+                    }
+                )
             }
         }
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-fun AdventureListEmptyPreview() {
-    LabTheme {
-        AdventureList(
-            adventures = emptyList(),
-            modifier = Modifier.padding(8.dp),
-        )
     }
 }
